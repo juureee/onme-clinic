@@ -1,0 +1,525 @@
+/* ========================================
+   Tablet + PC : 768px 이상
+======================================== */
+@media (min-width: 768px) {
+
+    .event-modal__dialog--poster {
+        max-height: calc(100vh - 48px);
+    }
+
+    .pc-floating-menu {
+        display: block;
+    }
+
+}
+
+
+/* ========================================
+   Tablet + Mobile : 1024px 이하 공통
+======================================== */
+@media (max-width: 1024px) {
+
+    .event {
+        padding: 50px 0;
+    }
+
+    .event-nav {
+        width: 46px;
+        height: 46px;
+        margin-top: -23px;
+    }
+
+    .event-nav--prev {
+        left: -20px;
+    }
+
+    .event-nav--next {
+        right: -20px;
+    }
+
+    .monthly-card__content {
+        padding: 32px;
+    }
+
+    .monthly-card__title {
+        margin-top: 16px;
+        font-size: 30px;
+    }
+
+    .monthly-card__description {
+        font-size: 14px;
+    }
+
+    .monthly-card__tags span {
+        min-height: 38px;
+        font-size: 12px;
+    }
+
+    .monthly-card__prices strong {
+        font-size: 21px;
+    }
+
+}
+
+
+/* ========================================
+    Medium Screens : 768px ~ 1400px
+======================================== */
+@media (min-width: 768px) and (max-width: 1400px) {
+
+    .pc-floating-menu {
+        display: none;
+    }
+
+    .mobile-floating-menu {
+        display: block;
+    }
+
+}
+
+
+/* ========================================
+   Tablet : 768px ~ 920px
+======================================== */
+@media (min-width: 768px) and (max-width: 920px) {
+
+    .event-modal__dialog--poster {
+        width: min(560px, 100%);
+    }
+
+    .event-modal__dialog--poster .event-modal__image-wrap {
+        aspect-ratio: 1 / 1;
+        background: #f6f4fa;
+    }
+
+    .event-modal__dialog--poster .event-modal__image {
+        object-fit: contain;
+    }
+
+    .procedure__filter button {
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    .footer__top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 48px;
+    }
+
+    .footer__info {
+        gap: 64px;
+    }
+
+}
+
+
+/* ========================================
+   Mobile : 767px 이하
+======================================== */
+@media (max-width: 767px) {
+
+    .hero__picture {
+        height: clamp(360px, 90vw, 400px);
+    }
+
+    .hero__copy {
+        width: 100%;
+    }
+
+    .hero__title {
+        font-size: clamp(20px, 5vw, 28px);
+        line-height: 1.3;
+        letter-spacing: -0.04em;
+    }
+
+    .hero__text {
+        max-width: 420px;
+        margin-top: 12px;
+        font-size: 13px;
+        line-height: 1.65;
+        letter-spacing: -0.025em;
+    }
+
+    .section-head {
+        margin-bottom: 28px;
+    }
+
+    .event .section-head {
+        margin-bottom: 30px;
+    }
+
+    .procedure .section-head {
+        margin-bottom: 30px;
+    }
+
+    .section-head__label {
+        margin-bottom: 8px;
+
+        font-size: 11px;
+    }
+
+    .section-head__title {
+        font-size: 30px;
+    }
+
+    .event .section-head__title,
+    .procedure .section-head__title {
+        font-size: 30px;
+    }
+
+    .section-head__desc {
+        margin-top: 10px;
+
+        font-size: 14px;
+    }
+
+    .event .section-head__desc,
+    .procedure .section-head__desc {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .event {
+        padding: 50px 0;
+        overflow: hidden;
+    }
+
+    .event-swiper {
+        overflow: visible;
+    }
+
+    .event-swiper .swiper-slide {
+        width: auto;
+    }
+
+    .event-pagination {
+        display: none;
+    }
+
+    .event-modal {
+        align-items: flex-end;
+        padding: 12px;
+    }
+
+    .event-modal__dialog {
+        width: min(400px, 100%);
+        max-height: 88vh;
+        border-radius: 20px;
+        transform: translateY(30px);
+    }
+
+    .event-modal.is-open .event-modal__dialog {
+        transform: translateY(0);
+    }
+
+    .event-modal__image-wrap {
+        aspect-ratio: 1 / 1;
+    }
+
+    .event-modal__content {
+        padding: 20px 30px;
+    }
+
+    .event-modal__description-block,
+    .event-modal__caution-block {
+        padding: 16px 20px;
+    }
+
+    .event-modal__title {
+        font-size: 23px;
+    }
+
+    .event-modal__price-value {
+        font-size: 21px;
+    }
+
+    .monthly {
+        padding: 50px 0;
+    }
+
+    .monthly-card {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .monthly-card__image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .monthly-card__content {
+        padding: 24px;
+    }
+
+    .monthly-card__badge {
+        font-size: 12px;
+    }
+
+    .monthly-card__title {
+        margin: 12px 0;
+        font-size: 27px;
+    }
+
+    .monthly-card__treatment-notes {
+        gap: 7px;
+        margin-top: 14px;
+    }
+
+    .monthly-card__treatment-note {
+        padding: 4px 7px;
+        font-size: 10px;
+    }
+
+    .monthly-card__tags {
+        margin-top: 16px;
+        margin-bottom: 14px;
+    }
+
+    .monthly-card__offer {
+        margin-top: 22px;
+        padding-top: 16px;
+    }
+
+    .monthly-card__button {
+        min-height: 50px;
+        margin-top: 16px;
+        font-size: 15px;
+    }
+
+    .monthly-pagination {
+        margin-top: 16px;
+    }
+
+    .procedure {
+        padding: 50px 0;
+    }
+
+    .procedure__content {
+        margin-top: 28px;
+    }
+
+    .procedure__filter {
+        flex: 0 1 auto;
+        justify-content: flex-start;
+        padding-bottom: 4px;
+    }
+
+    .procedure__filter-shell {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .procedure__filter button {
+        flex: 0 0 auto;
+        min-width: auto;
+        height: 38px;
+        padding: 0 16px;
+        font-size: 13px;
+    }
+
+    .procedure__more-toggle {
+        height: 38px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .procedure__more-menu {
+        width: min(180px, calc(100vw - 48px));
+    }
+
+
+    .procedure-item__summary {
+        padding: 20px 18px 0;
+    }
+
+    .procedure-item__title {
+        padding-right: 35px;
+    }
+
+    .procedure-item__title label {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .procedure-item__title .procedure-item__name {
+        font-size: 15px;
+    }
+
+    .procedure-item__meta {
+        min-height: 52px;
+        padding: 8px 48px 8px 30px;
+    }
+
+    .procedure-item__meta .procedure-item__period {
+        font-size: 12px;
+    }
+
+    .procedure-item__toggle {
+        right: 0;
+    }
+
+    .procedure-item__detail-inner {
+        padding: 24px 18px;
+    }
+
+    .procedure-item__info {
+        grid-template-columns: 1fr;
+    }
+
+    .procedure-item__info>div+div {
+        border-top: 1px solid #e8e8ed;
+        border-left: 0;
+    }
+
+    .procedure-item__info>div {
+        padding: 12px 20px;
+    }
+
+    .procedure-item__price {
+        align-items: center;
+        min-height: 58px;
+        padding: 0 18px;
+        gap: 8px;
+    }
+
+    .procedure-item__price strong {
+        font-size: 18px;
+    }
+
+    .procedure-item__price del {
+        font-size: 12px;
+    }
+
+    .procedure-item__price span {
+        font-size: 13px;
+    }
+
+    .sticky-booking__inner {
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        padding: 10px 16px;
+    }
+
+    .sticky-booking__count {
+        font-size: 12px;
+    }
+
+    .sticky-booking__count strong {
+        font-size: 14px;
+    }
+
+    .sticky-booking__bottom {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .sticky-booking__total {
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .sticky-booking__total span {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .sticky-booking__total strong {
+        font-size: 18px;
+        white-space: nowrap;
+    }
+
+    .sticky-booking__next {
+        flex: 0 0 auto;
+        min-width: 92px;
+        height: 42px;
+        padding: 0 12px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .footer__inner {
+        padding: 50px 24px 100px;
+    }
+
+    .footer__top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+        padding-bottom: 28px;
+    }
+
+    .footer__info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 24px 16px;
+        width: 100%;
+    }
+
+    .footer__info-group {
+        min-width: 0;
+    }
+
+    .footer__links {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .mobile-floating-menu {
+        display: block;
+    }
+
+}
+
+
+/* ========================================
+   Small Mobile : 480px 이하
+======================================== */
+@media (max-width: 480px) {
+
+    .section-head__title,
+    .event .section-head__title,
+    .procedure .section-head__title {
+        font-size: 27px;
+    }
+
+    .header__reserve {
+        width: 88px;
+        height: 36px;
+        font-size: 12px;
+    }
+
+    .hero__text {
+        max-width: 176px;
+    }
+
+    .event-modal {
+        padding: 0 8px 8px;
+    }
+
+    .event-modal__dialog {
+        border-radius: 18px;
+    }
+
+    .event-modal__title {
+        font-size: 20px;
+    }
+
+    .monthly-card__title {
+        font-size: 24px;
+    }
+
+    .monthly-card__description {
+        font-size: 12px;
+    }
+
+    .procedure-item__meta {
+        min-height: 40px;
+    }
+
+    .procedure-item__meta .procedure-item__period {
+        font-size: 10px;
+    }
+}

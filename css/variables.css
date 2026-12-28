@@ -1,0 +1,60 @@
+:root {
+
+   /* ==============================
+       Color
+    ============================== */
+
+   --color-secondary: #4b3a8f;
+   --color-brand: #7c5cfc;
+   --color-accent: #8841fa;
+
+   --white: #ffffff;
+
+   --text: #313142;
+   --text-muted: #7f7e8f;
+
+   --border: #e8e8ee;
+
+   --bg: #f7f7f9;
+
+
+
+   /* ==============================
+       Layout
+    ============================== */
+
+   --container: 1260px;
+
+   --header-height: 80px;
+
+
+   /* ==============================
+       Radius
+    ============================== */
+
+   --radius-sm: 8px;
+   --radius-md: 12px;
+   --radius-lg: 18px;
+   --radius-xl: 24px;
+
+   --radius-full: 999px;
+
+
+   /* ==============================
+       Shadow
+    ============================== */
+
+   --shadow-sm: 0 6px 18px rgba(36, 34, 34, 0.08);
+
+   --shadow-md: 0 14px 35px rgba(36, 34, 34, 0.10);
+
+   --shadow-lg: 0 30px 80px rgba(0, 0, 0, 0.20);
+
+
+   /* ==============================
+       Transition
+    ============================== */
+
+   --transition: 0.3s ease;
+
+}

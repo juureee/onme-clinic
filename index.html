@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ON:ME Clinic</title>
+
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css">
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+
+
+<body>
+
+    <div id="wrap">
+
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header__inner inner">
+                <h1 class="header__logo logo">
+                    <a href="#" class="logo__link">
+                        <span class="logo__main">ON:ME</span>
+                        <span class="logo__sub">BEAUTY CLINIC</span>
+                    </a>
+                </h1>
+
+                <a href="#procedure" class="header__reserve">예약하기</a>
+            </div>
+        </header>
+
+
+
+        <!-- Main -->
+        <main>
+
+
+            <!-- Hero -->
+            <section class="hero">
+                <picture class="hero__picture">
+                    <source media="(max-width: 767px)" srcset="img/hero/hero_mobile.jpg">
+                    <img src="img/hero/hero_pc.jpg" alt="기간한정 이벤트">
+                </picture>
+
+                <div class="hero__content inner">
+                    <div class="hero__copy">
+                        <h2 class="hero__title">
+                            기간한정 최대 49% 할인<br>
+                            <span>ON:ME 특별 프로모션</span>
+                        </h2>
+
+                        <p class="hero__text">
+                            자연스럽게 달라지는 아름다움, 지금 특별한 혜택으로 만나보세요
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Event -->
+            <section class="event" id="event">
+                <div class="inner">
+
+                    <div class="section-head">
+                        <div class="section-head__content">
+                            <h2 class="section-head__title">
+                                실시간 인기 이벤트
+                            </h2>
+
+                            <p class="section-head__desc">
+                                원하는 이벤트를 선택해 자세한 내용을 확인해보세요
+                            </p>
+                        </div>
+
+                        <div class="event-pagination" aria-label="이벤트 슬라이드 위치">
+                            <button type="button" class="event-pagination__arrow event-pagination__prev"
+                                aria-label="이전 이벤트" disabled>‹</button>
+                            <strong>01</strong>
+                            <span>/ 06</span>
+                            <button type="button" class="event-pagination__arrow event-pagination__next"
+                                aria-label="다음 이벤트">›</button>
+                        </div>
+                    </div>
+
+                    <div class="event-slider">
+                        <div class="swiper event-swiper">
+                            <div class="swiper-wrapper">
+                                <!-- main.js에서 생성 -->
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- Monthly Pick -->
+            <section class="monthly" id="monthly">
+                <div class="inner">
+
+                    <div class="swiper monthly-swiper">
+                        <div class="swiper-wrapper">
+                            <!-- main.js에서 생성 -->
+                        </div>
+                    </div>
+
+                    <div class="monthly-pagination" aria-label="월간 이벤트 슬라이드 선택"></div>
+
+                </div>
+            </section>
+
+
+
+            <!-- Procedure -->
+            <section class="procedure" id="procedure">
+                <div class="inner">
+
+                    <div class="section-head">
+                        <div class="section-head__content">
+                            <h2 class="section-head__title">시술 선택</h2>
+                            <p class="section-head__desc">
+                                원하는 시술을 선택하고 이벤트 혜택을 확인해보세요
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="procedure__content">
+                        <div class="procedure__filter-shell">
+                            <div class="procedure__filter" role="group" aria-label="시술 카테고리">
+                                <button type="button" class="is-active" data-category="all">전체</button>
+                                <button type="button" data-category="surgery">눈 성형·코 성형</button>
+                                <button type="button" data-category="botox">보톡스·윤곽주사</button>
+                                <button type="button" data-category="filler">필러·실리프팅</button>
+                                <button type="button" data-category="lifting">리프팅·안티에이징</button>
+                                <button type="button" data-category="pigment">색소·모공·여드름</button>
+                                <button type="button" data-category="booster">스킨부스터</button>
+                                <button type="button" data-category="skin">피부관리·영양주사</button>
+                                <button type="button" data-category="body">바디·체형관리</button>
+                                <button type="button" data-category="waxing">제모</button>
+                            </div>
+
+                            <div class="procedure__more-wrap" hidden>
+                                <button type="button" class="procedure__more-toggle" aria-expanded="false"
+                                    aria-controls="procedureMoreMenu">
+                                    <span class="procedure__more-label">더보기</span>
+                                </button>
+                                <div class="procedure__more-menu" id="procedureMoreMenu" hidden></div>
+                            </div>
+                        </div>
+
+                        <div class="procedure__list"></div>
+                    </div>
+
+                </div>
+            </section>
+
+
+        </main>
+
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer__inner inner">
+
+                <div class="footer__top">
+                    <div class="footer__brand">
+                        <p class="footer__desc">자연스러운 아름다움의 시작</p>
+
+                        <a href="#" class="footer__logo">
+                            <span class="logo__main">ON:ME</span>
+                        </a>
+                    </div>
+
+                    <div class="footer__info">
+                        <div class="footer__info-group">
+                            <strong>상담 안내</strong>
+                            <p>평일 10:00 - 20:00</p>
+                            <p>토요일 10:00 - 16:00</p>
+                            <p>일요일 및 공휴일 휴무</p>
+                        </div>
+
+                        <div class="footer__info-group">
+                            <strong>CONTACT</strong>
+                            <p>대표번호 01-2345-6789</p>
+                            <p>서울특별시 강남구 테헤란로</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <div class="footer__links">
+                        <a href="#">이용약관</a>
+                        <a href="#">개인정보처리방침</a>
+                    </div>
+
+                    <p class="footer__copyright">
+                        © 2026 ON:ME. All rights reserved.
+                    </p>
+
+                    <p class="footer__notice">
+                        본 페이지는 포트폴리오 제작을 위한 가상의 프로젝트입니다.
+                    </p>
+                </div>
+
+            </div>
+        </footer>
+
+
+    </div>
+
+
+
+    <!-- Event Modal -->
+    <div class="event-modal" id="eventModal" aria-hidden="true">
+        <div class="event-modal__dim"></div>
+
+        <div class="event-modal__dialog event-modal__dialog--poster" role="dialog" aria-modal="true"
+            aria-labelledby="eventModalTitle">
+
+            <button type="button" class="event-modal__close" aria-label="이벤트 상세 닫기">
+                <span aria-hidden="true">×</span>
+            </button>
+
+            <div class="event-modal__image-wrap">
+                <img class="event-modal__image" src="" alt="">
+            </div>
+
+            <div class="event-modal__content">
+                <h3 class="event-modal__title" id="eventModalTitle"></h3>
+                <div class="event-modal__info">
+                    <div>
+                        <span>이벤트 기간</span>
+                        <strong class="event-modal__period"></strong>
+                    </div>
+
+                    <div>
+                        <span>마취시간</span>
+                        <strong class="event-modal__anesthesia-time"></strong>
+                    </div>
+
+                    <div>
+                        <span>회복기간</span>
+                        <strong class="event-modal__recovery"></strong>
+                    </div>
+                </div>
+
+                <div class="event-modal__description-block">
+                    <div class="event-modal__section-label">시술정보</div>
+                    <p class="event-modal__description"></p>
+                </div>
+
+                <div class="event-modal__caution-block">
+                    <div class="event-modal__section-label">주의사항</div>
+                    <ul class="event-modal__caution-list"></ul>
+                </div>
+
+                <div class="event-modal__price">
+                    <span>이벤트가</span>
+                    <strong class="event-modal__price-value"></strong>
+                </div>
+
+                <button type="button" class="event-modal__select">
+                    시술 선택
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- Contact Modal -->
+    <div class="contact-demo-modal" aria-hidden="true">
+        <button type="button" class="contact-demo-modal__dim" aria-label="상담 안내 닫기"></button>
+
+        <div class="contact-demo-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contactDemoTitle">
+            <button type="button" class="contact-demo-modal__close" aria-label="닫기">×</button>
+            <span class="contact-demo-modal__icon" aria-hidden="true">i</span>
+            <h2 id="contactDemoTitle">상담 안내</h2>
+            <p class="contact-demo-modal__message" aria-live="polite"></p>
+            <button type="button" class="contact-demo-modal__confirm">확인</button>
+        </div>
+    </div>
+
+
+
+    <!-- Sticky Booking -->
+    <div class="sticky-booking">
+        <div class="sticky-booking__inner">
+
+            <div class="sticky-booking__count">
+                선택한 시술 <strong>0</strong>개
+            </div>
+
+            <div class="sticky-booking__bottom">
+                <div class="sticky-booking__total">
+                    <span>총 금액</span>
+                    <strong>0원</strong>
+                </div>
+
+                <button type="button" class="sticky-booking__next" disabled>
+                    다음 단계로
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- Bottom Sheet -->
+    <div class="booking-sheet" aria-hidden="true">
+
+        <div class="booking-sheet__dim"></div>
+
+        <div class="booking-sheet__panel">
+            <div class="booking-sheet__handle"></div>
+
+            <!-- 1단계:선택한 시술 -->
+            <div class="booking-sheet__step booking-sheet__step--select">
+
+                <div class="booking-sheet__header">
+                    <h2>선택한 시술</h2>
+                    <button type="button" class="booking-sheet__close" aria-label="닫기">×</button>
+                </div>
+
+                <div class="booking-sheet__content">
+
+                    <!-- 선택한 시술 목록 -->
+                    <div class="booking-sheet__list"></div>
+
+                    <!-- 총 금액 -->
+                    <div class="booking-sheet__total">
+                        <span>총 금액</span>
+                        <strong>0원</strong>
+                    </div>
+
+                </div>
+
+                <div class="booking-sheet__footer">
+                    <button type="button" class="booking-sheet__next">
+                        예약 정보 입력
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- 2단계:예약 정보 입력 -->
+            <div class="booking-sheet__step booking-sheet__step--booking">
+
+                <div class="booking-sheet__header">
+                    <button type="button" class="booking-sheet__back" aria-label="이전 단계">←</button>
+                    <h2>예약 정보 입력</h2>
+                    <button type="button" class="booking-sheet__close" aria-label="닫기">×</button>
+                </div>
+
+                <div class="booking-sheet__content">
+
+                    <!-- 날짜/ 간 선택 -->
+                    <section class="booking-form__section">
+                        <h3 class="booking-form__title">날짜/시간 선택</h3>
+
+                        <!-- 선택된 월 -->
+                        <div class="booking-form__month">
+                            <strong class="booking-form__month-title"></strong>
+                            <button type="button" class="booking-form__calendar" aria-label="날짜 선택">📅</button>
+                        </div>
+
+                        <div class="booking-calendar">
+                            <div class="booking-calendar__header">
+                                <strong class="booking-calendar__title"></strong>
+                            </div>
+
+                            <div class="booking-calendar__week">
+                                <span>일</span>
+                                <span>월</span>
+                                <span>화</span>
+                                <span>수</span>
+                                <span>목</span>
+                                <span>금</span>
+                                <span>토</span>
+                            </div>
+
+                            <div class="booking-calendar__dates"></div>
+                        </div>
+
+                        <!-- 날짜 선택 -->
+                        <div class="booking-form__dates"></div>
+
+                        <!-- 시간 선택 -->
+                        <div class="booking-form__times"></div>
+                    </section>
+
+
+                    <!-- 상담 방식 -->
+                    <section class="booking-form__section">
+                        <div class="booking-form__consult">
+                            <label class="booking-form__radio">
+                                <input type="radio" name="consultation" value="detail">
+                                <span class="booking-form__radio-mark"></span>
+                                <span>시술 전 자세한 상담을 희망합니다.</span>
+                            </label>
+
+                            <label class="booking-form__radio">
+                                <input type="radio" name="consultation" value="quick">
+                                <span class="booking-form__radio-mark"></span>
+                                <span>상담 없이 빠른 시술을 희망합니다.</span>
+                            </label>
+                        </div>
+                    </section>
+
+
+                    <!-- 결제 예상 금액 -->
+                    <section class="booking-form__section booking-form__payment">
+                        <div class="booking-form__payment-row">
+                            <span>총 결제 예상금액<small>(VAT 별도)</small></span>
+                            <strong class="booking-form__payment-total">0원</strong>
+                        </div>
+
+                        <p class="booking-form__payment-notice">
+                            *결제는 내원 시 진행됩니다.
+                        </p>
+                        <p class="booking-form__feedback" role="alert" hidden></p>
+                    </section>
+
+                </div>
+
+                <div class="booking-sheet__footer">
+                    <button type="button" class="booking-form__submit">예약완료</button>
+                </div>
+
+            </div>
+
+
+            <div class="booking-sheet__step booking-sheet__step--complete" aria-live="polite">
+                <div class="booking-sheet__header">
+                    <h2>예약 완료</h2>
+                    <button type="button" class="booking-sheet__close" aria-label="닫기">×</button>
+                </div>
+
+                <div class="booking-complete__content">
+                    <span class="booking-complete__icon" aria-hidden="true">✓</span>
+                    <h3>예약이 완료되었습니다.</h3>
+                    <p class="booking-complete__notice">포트폴리오 시연용 예약입니다. 실제 접수는 이루어지지 않습니다.</p>
+                </div>
+
+                <div class="booking-sheet__footer">
+                    <button type="button" class="booking-complete__close">확인</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Mobile Floating Menu -->
+    <nav class="mobile-floating-menu mobile-floating-menu--light" aria-label="상담 메뉴">
+        <ul class="mobile-floating-menu__list">
+            <li class="mobile-floating-menu__item">
+                <button type="button" class="mobile-floating-menu__action" data-contact-demo="phone">
+                    <span class="mobile-floating-menu__icon" aria-hidden="true">☎</span>
+                    <span>전화 상담</span>
+                </button>
+            </li>
+
+            <li class="mobile-floating-menu__item mobile-floating-menu__item--kakao">
+                <button type="button" class="mobile-floating-menu__action" data-contact-demo="kakao">
+                    <span class="mobile-floating-menu__icon" aria-hidden="true">TALK</span>
+                    <span>카톡 상담</span>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+
+
+    <!-- PC Floating Menu -->
+    <nav class="pc-floating-menu" aria-label="빠른 메뉴">
+        <ul class="pc-floating-menu__list">
+            <li class="pc-floating-menu__item">
+                <button type="button" class="pc-floating-menu__action" data-contact-demo="phone">
+                    <span class="pc-floating-menu__icon" aria-hidden="true">☎</span>
+                    <span class="pc-floating-menu__label">전화 상담</span>
+                </button>
+            </li>
+
+            <li class="pc-floating-menu__item">
+                <button type="button" class="pc-floating-menu__action" data-contact-demo="kakao">
+                    <span class="pc-floating-menu__icon pc-floating-menu__icon--kakao" aria-hidden="true">TALK</span>
+                    <span class="pc-floating-menu__label">카톡 상담</span>
+                </button>
+            </li>
+
+            <li class="pc-floating-menu__item">
+                <a class="pc-floating-menu__top" href="#wrap" aria-label="페이지 맨 위로 이동">
+                    <span class="pc-floating-menu__top-icon" aria-hidden="true">↑</span>
+                    <span class="pc-floating-menu__label">TOP</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+
+    <!-- JS -->
+    <script src="vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/event.js"></script>
+    <script src="js/procedure.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+
+
+
+</html>
